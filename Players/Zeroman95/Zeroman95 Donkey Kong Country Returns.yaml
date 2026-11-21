@@ -6,7 +6,7 @@ game: Donkey Kong Country Returns
 requires:
   version: 0.6.8
   game:
-    Donkey Kong Country Returns: 0.2.3
+    Donkey Kong Country Returns: 0.2.4
 
 Donkey Kong Country Returns:
   progression_balancing: # UNCHANGED
@@ -94,12 +94,8 @@ Donkey Kong Country Returns:
     'false': 0
     'true': 50
 
-  puzzle_piece_amount: # UNCHANGED
-    250: 50
-    random: 0
-    random-low: 0 # random value weighted towards lower values
-    random-high: 0 # random value weighted towards higher values
-    random-range-0-300: 0 # random value between 0 and 300
+  puzzle_piece_amount: # Sets a random amount of puzzle pieces. Helps with generation.
+    random-high: 99
 
   puzzle_pieces: # All Puzzle Pieces give checks.
     'false': 0
