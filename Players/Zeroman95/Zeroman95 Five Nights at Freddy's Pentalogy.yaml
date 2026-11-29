@@ -1,0 +1,147 @@
+﻿name: ZeromanFNAF3{NUMBER}
+
+description: Zeromans Five Nights at Freddy's Pentalogy Template
+
+game: Five Nights at Freddy's Pentalogy
+requires:
+  version: 0.6.8
+  game:
+    Five Nights at Freddy's Pentalogy: 0.1.1
+
+Five Nights at Freddy's Pentalogy:
+  progression_balancing: # UNCHANGED
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-0-99: 0 # random value between 0 and 99
+    disabled: 0 # equivalent to 0
+    normal: 50 # equivalent to 50
+    extreme: 0 # equivalent to 99
+
+  accessibility: # UNCHANGED
+    full: 50
+    minimal: 0
+
+  logic_difficulty: # UNCHANGED
+    normal: 50
+    loose: 0
+
+  death_link: # FNAF Death Scare
+    'false': 0
+    'true': 50
+
+  dl_amnesty: # I won't know until it says Deathlink sent.
+    random-range-1-10: 99
+
+  rand_games: # The only FNaF Game I own.
+    { FNaF3 }
+
+  global_nights: # UNCHANGED
+    'true': 0
+    true_progressive: 0
+    'false': 50
+
+  faztoken_weight: # UNCHANGED
+    75: 50
+    random: 0
+    random-low: 0 # random value weighted towards lower values
+    random-high: 0 # random value weighted towards higher values
+    random-range-10-90: 0 # random value between 10 and 90
+
+  joke_filler: # UNCHANGED
+    'false': 0
+    'true': 50
+
+  fnaf1_goal: # Don't own FNaF1.
+    none: 50
+    main_nights: 0
+    all_nights: 0
+    max_mode: 0
+    everything: 0
+
+  fnaf1_sanities: # Don't own FNaF1.
+    []
+
+  fnaf1_rand_sys: # Don't own FNaF1.
+    'false': 50
+    'true': 0
+
+  fnaf2_goal: # Don't own FNaF2.
+    none: 50
+    main_nights: 0
+    all_nights: 0
+    all_challenges: 0
+    max_mode: 0
+    everything: 0
+
+  fnaf2_sanities: # Don't own FNaF2.
+    []
+
+  fnaf2_rand_sys: # Don't own FNaF2.
+    'false': 50
+    'true': 0
+
+  fnaf3_goal: # Night 6 is Nightmare mode.
+    none: 0
+    main_nights: 0
+    main_aggressive_nights: 0
+    all_nights: 50
+    max_mode: 0
+    everything: 0
+
+  fnaf3_sanities: # Scaresanity is not going on because it turns off Deathlink.
+    [Hoursanity, Loresanity, Camerasanity, Randomized extras]
+
+  fnaf3_rand_sys: # UNCHANGED
+    'false': 0
+    'true': 50
+
+  good_ending: # UNCHANGED
+    'false': 50
+    'true': 0
+
+  fnaf4_goal: # Don't own FNaF4.
+    none: 50
+    main_nights: 0
+    all_nights: 0
+    night_8: 0
+    all_challenges: 0
+    max_mode: 0
+    everything: 0
+
+  fnaf4_sanities: # Don't own FNaF4.
+    []
+
+  fnaf4_rand_sys: # Don't own FNaF4.
+    'false': 50
+    'true': 0
+
+  fnafsl_goal: # Don't own FNaFSL.
+    none: 50
+    main_nights: 0
+    all_nights: 0
+
+  fnafsl_sanities: # Don't own FNaFSL.
+    {}
+
+  easy_ennard: # Don't own FNaFSL.
+    'false': 50
+    'true': 0
+
+  local_items: []
+
+  non_local_items: []
+
+  start_inventory: {}
+
+  start_hints: []
+
+  start_location_hints: []
+
+  exclude_locations: []
+
+  priority_locations: []
+
+  item_links: []
+
+  plando_items: []
