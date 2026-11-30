@@ -1,22 +1,16 @@
-﻿name: ZeromanFNAF3{NUMBER}
+﻿name: ZeromanFNaF3{NUMBER}
 
-description: Zeromans Five Nights at Freddy's Pentalogy
+description: Zeromans Five Nights at Freddy's Pentalogy YAML
 
 game: Five Nights at Freddy's Pentalogy
 requires:
   version: 0.6.8
   game:
-    Five Nights at Freddy's Pentalogy: 0.1.1
+    Five Nights at Freddy's Pentalogy: 0.1.2
 
 Five Nights at Freddy's Pentalogy:
-  progression_balancing: # UNCHANGED
-    random: 0
-    random-low: 0 # random value weighted towards lower values
-    random-high: 0 # random value weighted towards higher values
-    random-range-0-99: 0 # random value between 0 and 99
-    disabled: 0 # equivalent to 0
-    normal: 50 # equivalent to 50
-    extreme: 0 # equivalent to 99
+  progression_balancing: # Increased due to only playing FNaF3.
+    75: 99
 
   accessibility: # UNCHANGED
     full: 50
@@ -26,14 +20,14 @@ Five Nights at Freddy's Pentalogy:
     normal: 50
     loose: 0
 
-  death_link: # FNAF Death Scare
+  death_link: # FNaF Death Scare.
     'false': 0
     'true': 50
 
-  dl_amnesty: # I won't know until it says Deathlink sent.
+  dl_amnesty: # Won't know until I die a certain amount of times.
     random-range-1-10: 99
 
-  rand_games: # The only FNaF Game I own.
+  rand_games: # The only FNaF Game I own a license for.
     { FNaF3 }
 
   global_nights: # UNCHANGED
@@ -48,9 +42,9 @@ Five Nights at Freddy's Pentalogy:
     random-high: 0 # random value weighted towards higher values
     random-range-10-90: 0 # random value between 10 and 90
 
-  joke_filler: # UNCHANGED
-    'false': 0
-    'true': 50
+  joke_filler: # Turned off due to confusion.
+    'false': 50
+    'true': 0
 
   fnaf1_goal: # Don't own FNaF1.
     none: 50
@@ -65,6 +59,9 @@ Five Nights at Freddy's Pentalogy:
   fnaf1_rand_sys: # Don't own FNaF1.
     'false': 50
     'true': 0
+
+  fnaf1_packs: # Don't own FNaF1.
+    []
 
   fnaf2_goal: # Don't own FNaF2.
     none: 50
@@ -81,11 +78,14 @@ Five Nights at Freddy's Pentalogy:
     'false': 50
     'true': 0
 
-  fnaf3_goal: # Night 6 is Nightmare mode.
+  fnaf2_packs: # Don't own FNaF2.
+    []
+
+  fnaf3_goal: # 12 Nights at Freddy's.
     none: 0
     main_nights: 0
-    main_aggressive_nights: 0
-    all_nights: 50
+    main_aggressive_nights: 50
+    all_nights: 0
     max_mode: 0
     everything: 0
 
@@ -95,6 +95,9 @@ Five Nights at Freddy's Pentalogy:
   fnaf3_rand_sys: # UNCHANGED
     'false': 0
     'true': 50
+
+  fnaf3_packs: # UNCHANGED
+    []
 
   good_ending: # UNCHANGED
     'false': 50
@@ -115,6 +118,9 @@ Five Nights at Freddy's Pentalogy:
   fnaf4_rand_sys: # Don't own FNaF4.
     'false': 50
     'true': 0
+
+  fnaf4_packs: # Don't own FNaF4.
+    []
 
   fnafsl_goal: # Don't own FNaFSL.
     none: 50
