@@ -138,7 +138,7 @@ Five Nights at Freddy's Pentalogy:
 
   non_local_items: []
 
-  start_inventory: {}
+  start_inventory: { 'Extras Unlock (FNaF3)': 1 }
 
   start_hints: []
 
